@@ -56,7 +56,7 @@ View the certificate status [here](https://sideloading.net/certificates/)!
 | National Oilwell Varco, Inc (Carbon LAM) | ❌ Revoked | Jan 26 22:23:53 2026 GMT | Jan 26 22:23:53 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demoss5) | ❌ Revoked | Jan 25 03:08:12 2026 GMT | Jan 25 03:08:12 2027 GMT |
 | Viet Nam Rubber Group Limited (XC iOS demo4) | ❌ Revoked | Jan 25 03:07:51 2026 GMT | Jan 25 03:07:51 2027 GMT |
-| Viet Nam Rubber Group Limited (XC iOS demo3) | ❌ Revoked | Jan 25 03:07:30 2026 GMT | Jan 25 03:07:30 2027 GMT |
+| Viet Nam Rubber Group Limited (XC iOS demo3) | ⚠️ Status: Unknown | Jan 25 03:07:30 2026 GMT | Jan 25 03:07:30 2027 GMT |
 
 ---
 
