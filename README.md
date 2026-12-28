@@ -1,20 +1,20 @@
 <p align="center">
-  <a href="https://sideloading.net/">
-    <img src="https://sideloading.net/logo.png" width="100" alt="NexSideloading Logo">
+  <a href="https://github.com/hoangnhatkhang24062/TikiCertificates">
+    <img src="https://raw.githubusercontent.com/hoangnhatkhang24062/TikiCertificates/main/logo.png" width="100" alt="TikiCertificates logo">
   </a>
 </p>
 
 <h1 align="center">
-  NexCerts - <a href="https://sideloading.net/">NexSideloading</a>
+  TikiCertificates
 </h1>
 
 <p align="center">
-  <strong>The leading public iOS enterprise certificate repository!</strong>
+  <strong>Kho lưu trữ chứng chỉ doanh nghiệp iOS miễn phí!</strong>
 </p>
 
 <p align="center">
-  <a href="https://sideloading.net/certificates/">
-    <img src="https://custom-icon-badges.demolab.com/badge/Download%20Certificates-blue?style=for-the-badge&logo=download&logoColor=white" alt="Download Certificates">
+  <a href="https://github.com/hoangnhatkhang24062/TikiCertificates/archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/Download-Certificates-blue?style=for-the-badge&logo=github" alt="Download Certificates">
   </a>
 </p>
 
