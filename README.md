@@ -20,11 +20,6 @@
 
 ---
 
-## API
-Check out our API at [https://sideloading.net/api/](https://sideloading.net/api/#cert-list)
-
----
-
 -  Sources for these certificates include: [Loyahdev](https://github.com/loyahdev/certificates), [NezusHub](https://forum.nezushub.vip/forums/public-certificates.7/)/[NabzClan](https://nabzclan.vip/resources/categories/ios-certificates.2/), [AppleJR](https://www.applejr.net/), [Khoindvn](https://khoindvn.io.vn/), [CocoCloud](https://cococloud-signing.vip), [Eojoo](https://github.com/eojoo/free-ios-certificates), and [Delta Executor](https://delta.bz/) for missing P12 certificates. Some certs were shared on the NexSideloading Discord.  
   Most of these certificates originate from [AppleP12 Telegram](https://t.me/s/AppleP12).  
 - Certificate statuses update every 30 minutes.  
